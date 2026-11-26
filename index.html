@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="IVOIRE BOX conçoit, fabrique et installe en Côte d'Ivoire des boîtes aux lettres individuelles et collectives pour maisons, immeubles et résidences.">
+  <meta name="theme-color" content="#153e32">
+  <title>IVOIRE BOX — Le courrier au plus près de vous</title>
+  <style>
+    :root{--green:#153e32;--green2:#205846;--orange:#e58b35;--cream:#f7f5ef;--ink:#17231e;--muted:#68756e;--line:#e5e9e4;--white:#fff;--shadow:0 18px 55px rgba(21,62,50,.11)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}
+    .container{width:min(1160px,calc(100% - 40px));margin:auto}.topbar{background:var(--green);color:#e8f0eb;font-size:12px;padding:8px 0}.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(229,233,228,.8)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.5px;color:var(--green);font-size:22px}.brandmark{width:43px;height:43px;border-radius:13px;background:var(--green);color:white;display:grid;place-items:center;font-weight:900;position:relative;box-shadow:inset -5px -5px 0 rgba(0,0,0,.12)}.brandmark:after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--orange);right:6px;top:6px}
+    .navlinks{display:flex;align-items:center;gap:27px;font-size:14px;font-weight:650;color:#405149}.navlinks a:hover{color:var(--orange)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;padding:13px 21px;font-weight:750;cursor:pointer;transition:.2s}.btn-primary{background:var(--orange);color:#fff;box-shadow:0 8px 20px rgba(229,139,53,.22)}.btn-primary:hover{transform:translateY(-2px);background:#d77c26}.btn-dark{background:var(--green);color:#fff}.btn-outline{border:1px solid #cbd6cf;color:var(--green);background:transparent}.menu-btn{display:none;background:none;border:0;font-size:26px;color:var(--green)}
+    .hero{background:var(--cream);overflow:hidden;position:relative}.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:38px;padding:76px 0 82px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green2);font-size:12px;font-weight:850;letter-spacing:1.7px;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--orange)}h1{font-size:clamp(42px,5.3vw,68px);line-height:1.04;letter-spacing:-2.5px;color:var(--green);margin:18px 0}.hero p{font-size:17px;color:#5d6a63;max-width:570px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-note{font-size:12px!important;margin-top:18px;color:#7c877f!important}.hero-visual{position:relative;min-height:430px;display:grid;place-items:center}.hero-visual:before{content:"";position:absolute;width:390px;height:390px;border-radius:50%;background:#e9e4d8;right:5%;top:15px}.mailbox-scene{position:relative;width:min(100%,510px);height:390px}.wall{position:absolute;right:4%;top:10%;width:79%;height:76%;border-radius:18px;background:linear-gradient(135deg,#e5ded0,#f4f0e7);box-shadow:var(--shadow)}.wall:before{content:"";position:absolute;inset:18px;border:1px solid rgba(21,62,50,.1);border-radius:10px}.mailbox{position:absolute;z-index:2;left:15%;top:20%;width:65%;height:60%;background:linear-gradient(135deg,#285e4a,#153e32);border-radius:16px 16px 9px 9px;box-shadow:0 22px 30px rgba(17,48,37,.25);transform:perspective(700px) rotateY(-7deg)}.mailbox:before{content:"";position:absolute;left:8%;right:8%;top:18%;height:11px;background:#0d2d23;border-radius:4px;box-shadow:inset 0 2px 4px #061b14}.mailbox:after{content:"";position:absolute;left:12%;right:12%;bottom:12%;height:43%;border:1px solid rgba(255,255,255,.23);border-radius:5px;background:linear-gradient(145deg,rgba(255,255,255,.08),transparent)}.mailbox-label{position:absolute;z-index:3;left:30%;top:46%;color:#fff;font-size:12px;font-weight:800;letter-spacing:2px}.mailbox-lock{position:absolute;z-index:4;right:22%;bottom:26%;width:12px;height:12px;border-radius:50%;background:var(--orange);border:2px solid #f5c58f}.mailbox-side{position:absolute;z-index:1;left:11%;top:25%;width:10%;height:54%;background:#0f3025;transform:skewY(-16deg);border-radius:8px 0 0 8px}.base{position:absolute;z-index:0;bottom:10%;left:7%;width:78%;height:24px;background:#c9c0ae;border-radius:50%;filter:blur(2px)}.floating-tag{position:absolute;z-index:5;right:0;bottom:8%;background:#fff;padding:14px 17px;border-radius:14px;box-shadow:var(--shadow);font-size:12px;font-weight:800;color:var(--green)}.floating-tag span{display:block;color:var(--muted);font-weight:500}
+    
+    .hero-photo{position:relative;z-index:1;width:100%;height:390px;margin:0;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);background:#e9eee9}
+    .hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+    .hero-photo figcaption{position:absolute;left:14px;bottom:14px;background:rgba(21,62,50,.88);color:#fff;padding:8px 12px;border-radius:8px;font-size:11px}
+    .product-art{height:220px;background:#f2f4ef;overflow:hidden}
+    .product-art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+    .product-card:hover .product-art img{transform:scale(1.04)}
+    .photo-credit{font-size:10px;color:#78847d;margin-top:8px}
+
+    .trust-strip{border-bottom:1px solid var(--line);background:#fff}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:23px 0}.trust-item{display:flex;align-items:center;justify-content:center;gap:12px;color:#506057;font-size:13px;font-weight:700}.trust-icon{width:37px;height:37px;border-radius:11px;background:#edf3ef;color:var(--green);display:grid;place-items:center;font-size:18px}
+    section{padding:86px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 42px}.section-head h2{font-size:clamp(30px,4vw,43px);line-height:1.13;letter-spacing:-1.3px;color:var(--green);margin:13px 0}.section-head p{color:var(--muted);margin:0}.products{background:#fff}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product-card{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:white;transition:.25s}.product-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.product-art{height:220px;background:linear-gradient(145deg,#f2f4ef,#e5ece6);display:grid;place-items:center;position:relative;overflow:hidden}.product-art.collective{background:linear-gradient(145deg,#f3eee5,#e7dfd1)}.product-art.residence{background:linear-gradient(145deg,#e9eeef,#dce6e5)}.mini-box{width:170px;height:135px;background:linear-gradient(145deg,#2c654f,#153e32);border-radius:12px;box-shadow:0 16px 22px #153e3233;position:relative}.mini-box:before{content:"";position:absolute;left:14px;right:14px;top:29px;height:8px;background:#0c2e22;border-radius:3px}.mini-box:after{content:"";position:absolute;left:22px;right:22px;bottom:16px;height:44px;border:1px solid #ffffff50;border-radius:4px}.mini-box .keyhole{position:absolute;z-index:2;right:35px;bottom:34px;width:8px;height:8px;border-radius:50%;background:var(--orange)}.collective .mini-box{width:220px;height:150px;display:grid;grid-template-columns:repeat(3,1fr);gap:5px;padding:10px;background:#1d503d}.cell{background:linear-gradient(145deg,#38765c,#194632);border:1px solid #ffffff2b;border-radius:4px;position:relative}.cell:after{content:"";position:absolute;left:9px;right:9px;top:17px;height:4px;background:#0c2e22}.residence .mini-box{width:205px;height:158px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:5px;padding:10px}.product-content{padding:23px}.product-content h3{color:var(--green);margin:0 0 7px;font-size:20px}.product-content p{font-size:14px;color:var(--muted);margin:0 0 17px}.product-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:15px;font-size:12px;color:#617067}.pill{background:#fff2e5;color:#a85e1c;padding:6px 10px;border-radius:999px;font-weight:800}
+    .how{background:var(--cream)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.step{background:#fff;border:1px solid #e9e9e1;border-radius:17px;padding:23px}.step-no{width:37px;height:37px;border-radius:12px;background:var(--green);color:white;display:grid;place-items:center;font-weight:850;margin-bottom:17px}.step h3{color:var(--green);font-size:17px;margin:0 0 7px}.step p{color:var(--muted);font-size:13px;margin:0}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}.about-visual{min-height:390px;background:var(--green);border-radius:24px;padding:30px;position:relative;overflow:hidden;color:#fff}.about-visual:before,.about-visual:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:310px;height:310px;right:-75px;top:-70px}.about-visual:after{width:220px;height:220px;right:-30px;top:-25px}.about-visual h3{position:relative;z-index:1;font-size:28px;line-height:1.15;max-width:280px;margin:0}.about-stats{position:absolute;left:30px;right:30px;bottom:28px;display:grid;grid-template-columns:1fr 1fr;gap:14px}.stat{border-top:1px solid #ffffff45;padding-top:12px}.stat strong{display:block;font-size:24px;color:#ffc17c}.stat span{font-size:12px;color:#d7e2dc}.about-copy h2{font-size:clamp(30px,4vw,42px);line-height:1.1;color:var(--green);letter-spacing:-1.3px;margin:14px 0}.about-copy p{color:var(--muted)}.checklist{list-style:none;padding:0;margin:22px 0}.checklist li{padding:8px 0 8px 28px;position:relative;color:#405149;font-weight:650;font-size:14px}.checklist li:before{content:"✓";position:absolute;left:0;top:7px;color:var(--orange);font-weight:900;font-size:18px}
+    .partnership{background:#153e32;color:white;position:relative;overflow:hidden}.partnership:after{content:"";position:absolute;width:500px;height:500px;border:1px solid #ffffff16;border-radius:50%;right:-130px;top:-230px}.partnership .container{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}.partnership .eyebrow{color:#ffc17c}.partnership h2{font-size:clamp(31px,4vw,45px);line-height:1.1;margin:15px 0}.partnership p{color:#d0ddd5}.partner-note{border:1px solid #ffffff38;background:#ffffff0b;border-radius:18px;padding:24px}.partner-note strong{display:block;color:#ffc17c;margin-bottom:8px}.partner-note p{font-size:13px;margin:0}
+    .contact{background:#fff}.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px}.contact-info h2{font-size:39px;color:var(--green);line-height:1.1;margin:12px 0}.contact-info p{color:var(--muted)}.contact-detail{display:flex;gap:12px;align-items:flex-start;margin:22px 0;color:#45574d;font-size:14px}.contact-detail b{display:block;color:var(--green)}.form{background:var(--cream);padding:28px;border-radius:20px;display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:800;color:#405149}.field input,.field select,.field textarea{border:1px solid #dfe5df;background:#fff;border-radius:10px;padding:12px 13px;outline:none;color:var(--ink)}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green)}.field textarea{min-height:110px;resize:vertical}.form small{grid-column:1/-1;color:#7c877f;font-size:11px}
+    footer{background:#102f26;color:#d5e0d9;padding:45px 0 22px}.footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid #ffffff22}.footer-brand{font-size:23px;font-weight:900;color:#fff}.footer-brand span{color:var(--orange)}.footer-top p{max-width:400px;font-size:13px;color:#b7c7be}.footer-links{display:flex;gap:22px;flex-wrap:wrap;font-size:13px}.footer-bottom{padding-top:18px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:11px;color:#9db0a5}.disclaimer{max-width:850px;margin-top:12px;color:#9db0a5;font-size:11px}
+    .toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:#153e32;color:white;padding:13px 18px;border-radius:12px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:50;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:850px){.navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:white;padding:20px 25px 25px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu-btn{display:block}.nav>.btn{display:none}.hero-grid{grid-template-columns:1fr;padding:58px 0 50px}.hero-visual{min-height:300px}.hero-photo{height:320px}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.about-grid,.partnership .container,.contact-grid{grid-template-columns:1fr;gap:32px}.about-visual{min-height:330px}}
+    @media(max-width:560px){.container{width:min(100% - 30px,1160px)}.topbar .container{justify-content:center;text-align:center}.hero-grid{padding-top:43px}.hero h1{font-size:43px}.hero p{font-size:15px}.hero-visual{min-height:245px;margin-top:-10px}.hero-photo{height:245px}.trust-grid{grid-template-columns:1fr;gap:12px}.trust-item{justify-content:flex-start}.cards,.steps{grid-template-columns:1fr}section{padding:65px 0}.product-art{height:200px}.form{grid-template-columns:1fr;padding:20px}.field.full,.form small{grid-column:auto}.contact-info h2{font-size:33px}.footer-top{display:block}.footer-links{margin-top:20px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>Fabrication locale · Installation · Maintenance</span><span>Une initiative ivoirienne pour l'habitat</span></div></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#accueil" aria-label="IVOIRE BOX accueil"><span class="brandmark">IB</span><span>IVOIRE BOX</span></a>
+      <nav class="navlinks" id="navlinks">
+        <a href="#concept">Le concept</a><a href="#produits">Nos solutions</a><a href="#fonctionnement">Comment ça marche</a><a href="#partenariat">Partenariat</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary" href="#contact">Parler de mon projet <span>↗</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">La nouvelle réception du courrier</span>
+          <h1>Le courrier au plus <span style="color:var(--orange)">près de vous.</span></h1>
+          <p>Des boîtes aux lettres pensées et fabriquées en Côte d'Ivoire pour les maisons, les immeubles et les résidences. Une solution pratique, sécurisée et adaptée à notre cadre de vie.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#produits">Découvrir nos solutions <span>→</span></a><a class="btn btn-outline" href="#concept">Découvrir IVOIRE BOX</a></div>
+          <p class="hero-note">Entreprise privée indépendante · Projet de collaboration avec La Poste de Côte d'Ivoire</p>
+        </div>
+        <div class="hero-visual" aria-label="Photographie de boîtes aux lettres collectives en acier">
+          <figure class="hero-photo">
+            <img src="https://www.nasta.co.jp/product/upload_image/MB614S_001_09.jpg" alt="Ensemble réel de boîtes aux lettres murales en acier inoxydable dans un immeuble" loading="eager">
+            <figcaption>Exemple réel d'installation collective</figcaption>
+          </figure>
+          <div class="floating-tag">✓ Réception organisée<span>Pour chaque type d'habitat</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip"><div class="container trust-grid">
+      <div class="trust-item"><span class="trust-icon">🇨🇮</span>Conception et fabrication en Côte d'Ivoire</div>
+      <div class="trust-item"><span class="trust-icon">⌂</span>Pour maisons, immeubles et résidences</div>
+      <div class="trust-item"><span class="trust-icon">♧</span>Installation et maintenance locales</div>
+    </div></div>
+
+    <section class="products" id="produits">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Nos solutions</span><h2>Une boîte aux lettres adaptée à chaque habitat.</h2><p>Des solutions de référence pour imaginer des équipements adaptés aux particuliers comme aux gestionnaires immobiliers. Les photos illustrent des installations existantes et non des produits déjà fabriqués par IVOIRE BOX.</p></div>
+        <div class="cards">
+          <article class="product-card"><div class="product-art"><img src="https://www.meisei-shouji.co.jp/jcfiles/image/%E8%A5%BF%E5%81%B4IMG_0013.JPG" alt="Boîtes aux lettres individuelles en métal installées sur un mur extérieur" loading="lazy"></div><div class="product-content"><h3>IVOIRE BOX Maison</h3><p>Une boîte individuelle pour villa, maison ou entrée indépendante. Format compact, serrure et porte-étiquette.</p><div class="product-meta"><span>Usage individuel</span><span class="pill">Sur commande</span></div></div></article>
+          <article class="product-card"><div class="product-art collective"><img src="https://skrzynkinalisty.pl/modules/gm_bloggy/images/Skrzynka_lokatorska_podtynkowa.jpg" alt="Ensemble de boîtes aux lettres collectives encastrées dans le hall d’un immeuble" loading="lazy"></div><div class="product-content"><h3>IVOIRE BOX Immeuble</h3><p>Des modules collectifs personnalisables pour halls d'entrée, immeubles et copropriétés.</p><div class="product-meta"><span>6 à 36 compartiments</span><span class="pill">Modulaire</span></div></div></article>
+          <article class="product-card"><div class="product-art residence"><img src="https://asahiconnect.com/hubfs/24914712_s-1.jpg" alt="Grand ensemble de boîtes aux lettres pour une résidence collective" loading="lazy"></div><div class="product-content"><h3>IVOIRE BOX Résidence</h3><p>Un espace de réception centralisé pour résidences et ensembles immobiliers, avec signalétique harmonisée.</p><div class="product-meta"><span>Projet sur mesure</span><span class="pill">Personnalisable</span></div></div></article>
+        </div>
+        <p class="photo-credit">Photos de référence : Nasta, Meisei Shouji et Skrzynkinalisty.pl. Les droits des photographies appartiennent à leurs auteurs ou éditeurs respectifs.</p>
+      </div>
+    </section>
+
+    <section class="how" id="fonctionnement">
+      <div class="container"><div class="section-head"><span class="eyebrow">Un service de proximité</span><h2>De l'étude à l'installation.</h2><p>IVOIRE BOX souhaite accompagner chaque client tout au long de son projet d'équipement.</p></div>
+        <div class="steps">
+          <div class="step"><div class="step-no">01</div><h3>Échange et diagnostic</h3><p>Nous recueillons vos besoins, le nombre de logements et les contraintes du site.</p></div>
+          <div class="step"><div class="step-no">02</div><h3>Choix du modèle</h3><p>Nous proposons un format, une capacité et une finition adaptés à votre bâtiment.</p></div>
+          <div class="step"><div class="step-no">03</div><h3>Fabrication locale</h3><p>Les équipements sont conçus et fabriqués avec des partenaires industriels ivoiriens.</p></div>
+          <div class="step"><div class="step-no">04</div><h3>Pose et suivi</h3><p>Installation, vérification, entretien et accompagnement après la mise en place.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="concept"><div class="container about-grid">
+      <div class="about-visual"><h3>Une infrastructure simple pour mieux recevoir le courrier.</h3><div class="about-stats"><div class="stat"><strong>100 %</strong><span>Projet porté en Côte d'Ivoire</span></div><div class="stat"><strong>National</strong><span>Ambition de déploiement progressif</span></div></div></div>
+      <div class="about-copy"><span class="eyebrow">Notre ambition</span><h2>Faire de la boîte aux lettres un équipement essentiel de l'habitat ivoirien.</h2><p>IVOIRE BOX est un projet d'entreprise privée indépendante qui veut contribuer à mieux organiser la réception du courrier à domicile. Notre approche repose sur la fabrication locale, des équipements robustes et un service de proximité.</p><p>Nous souhaitons travailler avec les promoteurs immobiliers, syndics, gestionnaires de résidences, particuliers et acteurs du secteur postal.</p><ul class="checklist"><li>Des équipements conçus pour les réalités locales</li><li>Des solutions individuelles et collectives</li><li>Un réseau de pose et de maintenance à développer dans le pays</li><li>Une démarche de collaboration avec La Poste de Côte d'Ivoire</li></ul><a class="btn btn-dark" href="#contact">Construisons votre projet ↗</a></div>
+    </div></section>
+
+    <section class="partnership" id="partenariat"><div class="container">
+      <div><span class="eyebrow">Ouverture aux partenaires</span><h2>Construire une solution complémentaire avec La Poste de Côte d'Ivoire.</h2><p>IVOIRE BOX souhaite engager un dialogue avec La Poste afin d'étudier les exigences techniques des équipements, les conditions d'accès des agents de distribution et la possibilité d'un projet pilote dans une résidence.</p><a class="btn btn-primary" href="#contact">Proposer une collaboration ↗</a></div>
+      <div class="partner-note"><strong>Une démarche transparente</strong><p>IVOIRE BOX est un projet indépendant. Aucun partenariat officiel, agrément ou homologation n'est annoncé à ce stade. Toute collaboration sera définie par un accord écrit et dans le respect des règles applicables.</p></div>
+    </div></section>
+
+    <section class="contact" id="contact"><div class="container contact-grid">
+      <div class="contact-info"><span class="eyebrow">Parlons de votre projet</span><h2>Équipons ensemble vos logements.</h2><p>Vous êtes un particulier, un promoteur immobilier, un syndic ou un partenaire potentiel ? Présentez-nous votre besoin.</p>
+        <div class="contact-detail"><span>✉</span><div><b>Adresse e-mail</b>contact@ivoirebox.ci <small>(adresse à créer et activer)</small></div></div>
+        <div class="contact-detail"><span>⌖</span><div><b>Zone de développement</b>Côte d'Ivoire · lancement à organiser progressivement</div></div>
+        <div class="contact-detail"><span>▣</span><div><b>Activités</b>Fabrication · Vente · Installation · Maintenance</div></div>
+      </div>
+      <form class="form" id="contactForm">
+        <div class="field"><label for="name">Nom et prénom</label><input id="name" name="name" placeholder="Votre nom" required></div>
+        <div class="field"><label for="phone">Téléphone</label><input id="phone" name="phone" type="tel" placeholder="+225 ..." required></div>
+        <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="vous@exemple.com"></div>
+        <div class="field"><label for="profile">Vous êtes</label><select id="profile" name="profile"><option>Particulier</option><option>Promoteur immobilier</option><option>Syndic / gestionnaire</option><option>Entreprise / institution</option><option>Partenaire / investisseur</option></select></div>
+        <div class="field full"><label for="need">Votre besoin</label><select id="need" name="need"><option>Boîte aux lettres individuelle</option><option>Équipement d'un immeuble</option><option>Équipement d'une résidence</option><option>Partenariat / investissement</option><option>Autre demande</option></select></div>
+        <div class="field full"><label for="message">Votre message</label><textarea id="message" name="message" placeholder="Décrivez votre projet, la ville et le nombre de logements..."></textarea></div>
+        <button class="btn btn-primary field full" type="submit">Préparer ma demande ↗</button>
+        <small>Formulaire de démonstration : il ouvre votre application e-mail. Il ne transmet aucune donnée à un serveur.</small>
+      </form>
+    </div></section>
+  </main>
+
+  <footer><div class="container">
+    <div class="footer-top"><div><div class="footer-brand">IVOIRE <span>BOX</span></div><p>Le courrier au plus près de vous. Des solutions de réception du courrier pensées pour l'habitat ivoirien.</p></div><div class="footer-links"><a href="#concept">Le concept</a><a href="#produits">Nos solutions</a><a href="#partenariat">Partenariat</a><a href="#contact">Contact</a></div></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> IVOIRE BOX. Tous droits réservés.</span><span>Entreprise indépendante · Côte d'Ivoire</span></div>
+    <p class="disclaimer">Site de présentation d’un projet en cours de structuration. Les photographies montrent des exemples réels de boîtes aux lettres existantes, provenant de sites tiers ; elles ne représentent pas des produits fabriqués ou commercialisés par IVOIRE BOX. Les caractéristiques, prix, délais, disponibilités, homologations et partenariats restent à confirmer. IVOIRE BOX n'est pas affiliée à La Poste de Côte d'Ivoire à ce stade.</p>
+  </div></footer>
+  <div class="toast" id="toast">Votre demande est prête à être envoyée.</div>
+  <script>
+    const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+    menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const f=new FormData(e.currentTarget);
+      const subject=encodeURIComponent('Demande de contact – IVOIRE BOX');
+      const body=encodeURIComponent(
+        'Nom : '+f.get('name')+'\nTéléphone : '+f.get('phone')+'\nE-mail : '+f.get('email')+
+        '\nProfil : '+f.get('profile')+'\nBesoin : '+f.get('need')+'\n\nMessage : '+f.get('message')
+      );
+      const address='contact@ivoirebox.ci';
+      window.location.href='mailto:'+address+'?subject='+subject+'&body='+body;
+      const toast=document.getElementById('toast');toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),3200);
+    });
+  </script>
+</body>
+</html>

@@ -15,6 +15,22 @@
     .navlinks{display:flex;align-items:center;gap:27px;font-size:14px;font-weight:650;color:#405149}.navlinks a:hover{color:var(--orange)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;padding:13px 21px;font-weight:750;cursor:pointer;transition:.2s}.btn-primary{background:var(--orange);color:#fff;box-shadow:0 8px 20px rgba(229,139,53,.22)}.btn-primary:hover{transform:translateY(-2px);background:#d77c26}.btn-dark{background:var(--green);color:#fff}.btn-outline{border:1px solid #cbd6cf;color:var(--green);background:transparent}.menu-btn{display:none;background:none;border:0;font-size:26px;color:var(--green)}
     .hero{background:var(--cream);overflow:hidden;position:relative}.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:38px;padding:76px 0 82px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green2);font-size:12px;font-weight:850;letter-spacing:1.7px;text-transform:uppercase}.eyebrow:before{content:"";width:24px;height:2px;background:var(--orange)}h1{font-size:clamp(42px,5.3vw,68px);line-height:1.04;letter-spacing:-2.5px;color:var(--green);margin:18px 0}.hero p{font-size:17px;color:#5d6a63;max-width:570px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-note{font-size:12px!important;margin-top:18px;color:#7c877f!important}.hero-visual{position:relative;min-height:430px;display:grid;place-items:center}.hero-visual:before{content:"";position:absolute;width:390px;height:390px;border-radius:50%;background:#e9e4d8;right:5%;top:15px}.mailbox-scene{position:relative;width:min(100%,510px);height:390px}.wall{position:absolute;right:4%;top:10%;width:79%;height:76%;border-radius:18px;background:linear-gradient(135deg,#e5ded0,#f4f0e7);box-shadow:var(--shadow)}.wall:before{content:"";position:absolute;inset:18px;border:1px solid rgba(21,62,50,.1);border-radius:10px}.mailbox{position:absolute;z-index:2;left:15%;top:20%;width:65%;height:60%;background:linear-gradient(135deg,#285e4a,#153e32);border-radius:16px 16px 9px 9px;box-shadow:0 22px 30px rgba(17,48,37,.25);transform:perspective(700px) rotateY(-7deg)}.mailbox:before{content:"";position:absolute;left:8%;right:8%;top:18%;height:11px;background:#0d2d23;border-radius:4px;box-shadow:inset 0 2px 4px #061b14}.mailbox:after{content:"";position:absolute;left:12%;right:12%;bottom:12%;height:43%;border:1px solid rgba(255,255,255,.23);border-radius:5px;background:linear-gradient(145deg,rgba(255,255,255,.08),transparent)}.mailbox-label{position:absolute;z-index:3;left:30%;top:46%;color:#fff;font-size:12px;font-weight:800;letter-spacing:2px}.mailbox-lock{position:absolute;z-index:4;right:22%;bottom:26%;width:12px;height:12px;border-radius:50%;background:var(--orange);border:2px solid #f5c58f}.mailbox-side{position:absolute;z-index:1;left:11%;top:25%;width:10%;height:54%;background:#0f3025;transform:skewY(-16deg);border-radius:8px 0 0 8px}.base{position:absolute;z-index:0;bottom:10%;left:7%;width:78%;height:24px;background:#c9c0ae;border-radius:50%;filter:blur(2px)}.floating-tag{position:absolute;z-index:5;right:0;bottom:8%;background:#fff;padding:14px 17px;border-radius:14px;box-shadow:var(--shadow);font-size:12px;font-weight:800;color:var(--green)}.floating-tag span{display:block;color:var(--muted);font-weight:500}
     
+
+    .booking{padding:100px 0;background:#f5f7f3}
+    .booking-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+    .booking-highlight{display:flex;gap:18px;align-items:center;background:#fff;padding:22px;border-radius:16px;border:1px solid var(--line);margin-bottom:28px}
+    .booking-clock{display:grid;place-items:center;flex:0 0 76px;height:76px;border-radius:50%;background:var(--green);color:#fff;font-size:25px;font-weight:800}
+    .booking-highlight strong{font-size:18px}.booking-highlight p{font-size:13px;color:var(--muted);margin:4px 0 0}
+    .booking-list{list-style:none;padding:0;margin:0;display:grid;gap:22px}
+    .booking-list li{display:flex;gap:14px;align-items:flex-start}
+    .booking-list li>span{font-size:12px;font-weight:800;color:var(--orange);border:1px solid #ead5bd;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;flex:0 0 34px}
+    .booking-list b{display:block;font-size:15px}.booking-list small{color:var(--muted);font-size:13px}
+    .booking-form{background:#fff;padding:28px;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+    .booking-form h3{margin:0 0 18px;font-size:22px}
+    .payment-preview{background:#f8faf7;border:1px solid var(--line);padding:14px;border-radius:10px}
+    .payment-preview small{display:block;color:var(--muted);font-size:11px;margin-top:7px}
+    @media(max-width:800px){.booking{padding:70px 0}.booking-grid{grid-template-columns:1fr;gap:30px}.booking-form{padding:20px}}
+
     .hero-photo{position:relative;z-index:1;width:100%;height:390px;margin:0;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);background:#e9eee9}
     .hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
     .hero-photo figcaption{position:absolute;left:14px;bottom:14px;background:rgba(21,62,50,.88);color:#fff;padding:8px 12px;border-radius:8px;font-size:11px}
@@ -41,7 +57,7 @@
     <div class="container nav">
       <a class="brand" href="#accueil" aria-label="IVOIRE BOX accueil"><span class="brandmark">IB</span><span>IVOIRE BOX</span></a>
       <nav class="navlinks" id="navlinks">
-        <a href="#concept">Le concept</a><a href="#produits">Nos solutions</a><a href="#fonctionnement">Comment ça marche</a><a href="#partenariat">Partenariat</a><a href="#contact">Contact</a>
+        <a href="#concept">Le concept</a><a href="#produits">Nos solutions</a><a href="#fonctionnement">Comment ça marche</a><a href="#partenariat">Partenariat</a><a href="#installation">Installation 24h</a><a href="#contact">Contact</a>
       </nav>
       <a class="btn btn-primary" href="#contact">Parler de mon projet <span>↗</span></a>
       <button class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu">☰</button>
@@ -107,6 +123,39 @@
       <div class="partner-note"><strong>Une démarche transparente</strong><p>IVOIRE BOX est un projet indépendant. Aucun partenariat officiel, agrément ou homologation n'est annoncé à ce stade. Toute collaboration sera définie par un accord écrit et dans le respect des règles applicables.</p></div>
     </div></section>
 
+
+    <section class="booking" id="installation">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">Service express</span><h2>Votre installation sous 24 heures.</h2>
+          <p>Après validation de votre commande, notre équipe vous propose un créneau d'intervention selon vos disponibilités et celles de nos techniciens.</p></div>
+        <div class="booking-grid">
+          <div class="booking-copy">
+            <div class="booking-highlight"><span class="booking-clock">24h</span><div><strong>Intervention express</strong><p>Objectif : installation dans un délai maximal de 24 heures après confirmation, sous réserve de disponibilité, de stock et de couverture de votre zone.</p></div></div>
+            <ul class="booking-list">
+              <li><span>01</span><div><b>Choisissez votre équipement</b><small>Maison, immeuble ou résidence.</small></div></li>
+              <li><span>02</span><div><b>Indiquez votre adresse et vos créneaux</b><small>Nous vérifions la faisabilité du déplacement.</small></div></li>
+              <li><span>03</span><div><b>Confirmez votre commande</b><small>Le paiement en ligne sera proposé via un prestataire sécurisé une fois activé.</small></div></li>
+              <li><span>04</span><div><b>Notre équipe se déplace</b><small>Installation et vérification sur place.</small></div></li>
+            </ul>
+          </div>
+          <form class="form booking-form" id="bookingForm">
+            <h3>Demander une installation</h3>
+            <div class="field"><label for="bname">Nom et prénom</label><input id="bname" name="bname" placeholder="Votre nom" required></div>
+            <div class="field"><label for="bphone">Téléphone / WhatsApp</label><input id="bphone" name="bphone" type="tel" placeholder="+225 ..." required></div>
+            <div class="field"><label for="bcity">Ville et commune</label><input id="bcity" name="bcity" placeholder="Ex. Abidjan, Cocody" required></div>
+            <div class="field"><label for="baddress">Adresse précise</label><input id="baddress" name="baddress" placeholder="Quartier, rue, repère..." required></div>
+            <div class="field"><label for="btype">Type d'installation</label><select id="btype" name="btype"><option>Boîte aux lettres maison</option><option>Boîtes aux lettres immeuble</option><option>Équipement résidence</option></select></div>
+            <div class="field"><label for="bdate">Date souhaitée</label><input id="bdate" name="bdate" type="date" required></div>
+            <div class="field"><label for="bslot">Créneau préféré</label><select id="bslot" name="bslot"><option>Matin (8h–12h)</option><option>Après-midi (12h–16h)</option><option>Fin de journée (16h–19h)</option><option>Flexible selon disponibilité</option></select></div>
+            <div class="field"><label for="bqty">Quantité / nombre de logements</label><input id="bqty" name="bqty" type="number" min="1" value="1"></div>
+            <div class="field full payment-preview"><label for="bpayment">Moyen de paiement souhaité</label><select id="bpayment" name="bpayment"><option>Carte bancaire</option><option>Orange Money</option><option>MTN MoMo</option><option>Moov Money</option><option>Wave</option></select><small>Le paiement sera effectué uniquement sur une page sécurisée officielle après confirmation du devis. Aucun paiement n'est prélevé par ce formulaire.</small></div>
+            <button class="btn btn-primary field full" type="submit">Envoyer ma demande d'installation ↗</button>
+            <small>Cette demande ne vaut pas confirmation du rendez-vous. L'équipe doit confirmer le créneau et le délai de 24 h.</small>
+          </form>
+        </div>
+      </div>
+    </section>
+
     <section class="contact" id="contact"><div class="container contact-grid">
       <div class="contact-info"><span class="eyebrow">Parlons de votre projet</span><h2>Équipons ensemble vos logements.</h2><p>Vous êtes un particulier, un promoteur immobilier, un syndic ou un partenaire potentiel ? Présentez-nous votre besoin.</p>
         <div class="contact-detail"><span>✉</span><div><b>Adresse e-mail</b>contact@ivoirebox.ci <small>(adresse à créer et activer)</small></div></div>
@@ -127,9 +176,9 @@
   </main>
 
   <footer><div class="container">
-    <div class="footer-top"><div><div class="footer-brand">IVOIRE <span>BOX</span></div><p>Le courrier au plus près de vous. Des solutions de réception du courrier pensées pour l'habitat ivoirien.</p></div><div class="footer-links"><a href="#concept">Le concept</a><a href="#produits">Nos solutions</a><a href="#partenariat">Partenariat</a><a href="#contact">Contact</a></div></div>
+    <div class="footer-top"><div><div class="footer-brand">IVOIRE <span>BOX</span></div><p>Le courrier au plus près de vous. Des solutions de réception du courrier pensées pour l'habitat ivoirien.</p></div><div class="footer-links"><a href="#concept">Le concept</a><a href="#produits">Nos solutions</a><a href="#partenariat">Partenariat</a><a href="#installation">Installation 24h</a><a href="#contact">Contact</a></div></div>
     <div class="footer-bottom"><span>© <span id="year"></span> IVOIRE BOX. Tous droits réservés.</span><span>Entreprise indépendante · Côte d'Ivoire</span></div>
-    <p class="disclaimer">Site de présentation d’un projet en cours de structuration. Les photographies montrent des exemples réels de boîtes aux lettres existantes, provenant de sites tiers ; elles ne représentent pas des produits fabriqués ou commercialisés par IVOIRE BOX. Les caractéristiques, prix, délais, disponibilités, homologations et partenariats restent à confirmer. IVOIRE BOX n'est pas affiliée à La Poste de Côte d'Ivoire à ce stade.</p>
+    <p class="disclaimer">Site de présentation d’un projet en cours de structuration. Les photographies montrent des exemples réels de boîtes aux lettres existantes, provenant de sites tiers ; elles ne représentent pas des produits fabriqués ou commercialisés par IVOIRE BOX. Les caractéristiques, prix, délais, disponibilités, homologations et partenariats restent à confirmer. Le délai d’installation annoncé sous 24 h est un objectif soumis à confirmation du créneau, de la zone et du stock. Le paiement en ligne n’est pas encore activé : une intégration avec un prestataire de paiement et un système de commande sera nécessaire. IVOIRE BOX n'est pas affiliée à La Poste de Côte d'Ivoire à ce stade.</p>
   </div></footer>
   <div class="toast" id="toast">Votre demande est prête à être envoyée.</div>
   <script>
@@ -137,6 +186,23 @@
     menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
     nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
     document.getElementById('year').textContent=new Date().getFullYear();
+
+    document.getElementById('bookingForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const f=new FormData(e.currentTarget);
+      const subject=encodeURIComponent('Demande installation express – IVOIRE BOX');
+      const body=encodeURIComponent(
+        'Nom : '+f.get('bname')+'\nTéléphone : '+f.get('bphone')+
+        '\nVille / commune : '+f.get('bcity')+'\nAdresse : '+f.get('baddress')+
+        '\nInstallation : '+f.get('btype')+'\nDate souhaitée : '+f.get('bdate')+
+        '\nCréneau : '+f.get('bslot')+'\nQuantité : '+f.get('bqty')+
+        '\nPaiement souhaité : '+f.get('bpayment')
+      );
+      window.location.href='mailto:contact@ivoirebox.ci?subject='+subject+'&body='+body;
+      const toast=document.getElementById('toast');toast.textContent='Votre demande est prête dans votre application e-mail.';toast.classList.add('show');
+      setTimeout(()=>toast.classList.remove('show'),3500);
+    });
+
     document.getElementById('contactForm').addEventListener('submit',e=>{
       e.preventDefault();
       const f=new FormData(e.currentTarget);
